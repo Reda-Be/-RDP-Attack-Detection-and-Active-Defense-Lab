@@ -120,3 +120,28 @@ Alert and results on the Wazuh dashboard
 
 
 
+🎯 Conclusion & Expertise
+
+This lab demonstrates the implementation of a complete security lifecycle: Protection, Detection, and Response.
+
+By coupling Wazuh with Active Response, a standard monitoring tool is transformed into a powerful Intrusion Prevention System (IPS). Automating the response via netsh drastically reduces the window of exposure for the Windows server: the attacker is banned in seconds, long before they can test even a fraction of their wordlist.
+
+⚔️ Attack Simulation Mastery (Red Team Validation)
+
+This project highlights my ability to adopt an attacker's mindset to validate defensive robustness:
+
+  Attack Surface Reconnaissance: Deep understanding of RDP vulnerabilities and Windows audit policies.
+
+  Wordlist Engineering: Creating targeted payloads to simulate realistic brute force scenarios.
+
+  Hydra Proficiency: Advanced tool usage with specific flags (-t 1, -V) to test the accuracy of detection thresholds.
+
+  Offensive Log Analysis: Critical observation of attack signatures in logs to optimize detection rules.
+
+🛡️ Key Technical Takeaways:
+
+   Event Correlation: Successfully distinguishing a single typo from a brute force attack using timeframes.
+
+   Automation: The speed of an automated response far exceeds any possible human intervention.
+
+   Persistence: Using native firewall rules ensures the security policy remains active even after a system reboot.
